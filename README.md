@@ -1,10 +1,3 @@
-
-
-# FUTURE WORK
-Workspace levels configs
-Workspace with Firewall 
-Workspace with Hub and Spoke
-
 # databricks-infrastructure
 
 Terraform for deploying **Databricks-on-AWS**, plus the identity / bootstrap
@@ -269,3 +262,14 @@ There are two distinct identity providers, chained:
   enumerate.
 - See `CLAUDE.md` for conventions, safety rules, and the account-singular vs
   per-user resource split.
+
+
+## Pending Updates 
+Users will be able to select their preferred provisioning method.
+
+branch | description |
+|------|--------- |
+| main | as of today main only has the basic workspace provisioned 🟢 |
+| basic | basic workspace with minimal security setup and workspace configuration 🔴 |
+| firewall | workspace with AWS firewall 🔴 | 
+| hub and spoke | multi workspace with hub and spoke | 
