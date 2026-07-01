@@ -1,3 +1,10 @@
+# PENDING WORK 
+workspace level
+
+# FUTURE WORK
+Workspace with Firewall 
+Workspace with Hub and Spoke
+
 # databricks-infrastructure
 
 Terraform for deploying **Databricks-on-AWS**, plus the identity / bootstrap
