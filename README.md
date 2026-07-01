@@ -1,7 +1,7 @@
-# PENDING WORK 
-workspace level
+
 
 # FUTURE WORK
+Workspace levels configs
 Workspace with Firewall 
 Workspace with Hub and Spoke
 
