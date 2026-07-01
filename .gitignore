@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+output.plan
+target/
+crash.log
+crash.*.log
+# NOTE: .terraform.lock.hcl is intentionally NOT ignored — commit it.
+
+# Secrets — never commit credentials
+*.env
+.env.*
+*.pem
+*.key

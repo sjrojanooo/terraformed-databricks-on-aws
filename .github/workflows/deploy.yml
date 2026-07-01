@@ -1,0 +1,37 @@
+# Disabled until GitHub Actions OIDC (AWS + Databricks) is tested end-to-end.
+# This workflow still uses static AWS secrets and predates the OIDC setup; do not
+# re-enable it until the OIDC roles/service principal are verified. To restore,
+# uncomment below (and migrate the static AWS_ACCESS_KEY/SECRET to OIDC).
+#
+# on:
+#   push:
+#     branches:
+#       - 'production'
+#
+# jobs:
+#   terraform:
+#     name: "Terraform Plan"
+#     runs-on: ubuntu-latest
+#     permissions:
+#       contents: read
+#       pull-requests: write
+#     env:
+#       AWS_REGION: 'us-east-1'
+#       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY }}
+#       AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_KEY }}
+#       TF_VAR_env: 'production'
+#       TF_VAR_prefix: 'prod'
+#     steps:
+#       - name: Checkout
+#         uses: actions/checkout@v3
+#
+#       - name: Setup Terraform
+#         uses: hashicorp/setup-terraform@v1
+#         with:
+#             terraform_version: 1.9.2
+#       - name: Prepare environment
+#         run: 'make setup-production'
+#       - name: Check
+#         run: 'make check'
+#       - name: Deploy
+#         run: 'make apply'
